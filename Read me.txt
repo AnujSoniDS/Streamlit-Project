@@ -1,0 +1,29 @@
+📊 Blinkit Sales Dashboard – Streamlit Project
+
+The Blinkit Sales Dashboard is an interactive data visualization application built using Streamlit, Pandas, and Matplotlib. The project analyzes Blinkit grocery sales data and presents key business insights through dynamic filters, KPI cards, and visual charts.
+
+The dashboard allows users to filter data by Outlet Location Type, Outlet Size, and Outlet Type. Based on selected filters, it dynamically updates Total Sales, Average Sales, Total Items, and Average Rating.
+
+It includes
+
+Sales trend analysis by Outlet Establishment Year
+
+Fat content distribution visualization
+
+Sales comparison by outlet location
+
+Top-performing item categories
+
+Interactive data table for detailed analysis
+
+The project demonstrates skills in
+
+Data cleaning and preprocessing using Pandas
+
+Business KPI calculation
+
+Interactive dashboard development with Streamlit
+
+Data visualization using Matplotlib
+
+Applying filters and dynamic data updates
